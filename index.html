@@ -1,14 +1,58 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="refresh" content="0; url=inicio.html">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ESO me sirve - Tres Cantos</title>
-</head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3C Vibes — Taller de Grid</title><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="grid.css"></head>
 <body>
-    <p>Si no accedes automáticamente, pulsa aquí:</p>
-    <a href="inicio.html">Entrar enla web ESO me sirve</a>
-</body>
-</html>
+<header class="cabecera"><p>Festival ficticio · Taller de Diseño de Interfaces Web</p><h1>3C Vibes</h1>
+<nav aria-label="Principal"><ul class="menu"><li><a href="#cartel">Artistas</a></li><li><a href="#informacion">Planifica tu visita</a></li></ul></nav></header>
+<main>
+<section id="cartel"><h2>El cartel</h2><p>Seis artistas, dos días y el presupuesto de toda una legistlatura gastado en unas fiestas de verano...</p>
+<!-- Contenedor de Grid. El encabezado queda fuera. -->
+<div class="lista-artistas">
+        <article class="artista destacado">
+          <img class="foto-artista" src="img/metallica.png" alt="Imagen de los cuatro miembros del grupo de metal Metallica" width="400" height="400">
+          <h3>Metallica</h3><p>Los reyes del trash metal, que han dejado una huella imborrable a varias generaciones con sus melodías intensas y técnicas.</p>
+          <p><strong>Viernes · 18:00</strong></p>
+          <a class="enlace-artista" href="#informacion">Consultar información</a>
+        </article>
+        <article class="artista">
+          <img class="foto-artista" src="img/oliviarodrigo.png" alt="Artista musical Olivia Rodrigo" width="400" height="400">
+          <h3>Olivia Rodrigo</h3><p>Honestidad emocional y pop pegadizo que aborda el desamor y la decepción juvenil</p>
+          <p><strong>Viernes · 20:00</strong></p>
+          <a class="enlace-artista" href="#informacion">Consultar información</a>
+        </article>
+        <article class="artista">
+          <img class="foto-artista" src="img/camela.png" alt="Imagen del grupo de tecno-rumba Camela" width="400" height="400">
+          <h3>Camela</h3><p>Sintetizadores y ritmos bailables con letras apasionadas.</p>
+          <p><strong>Viernes · 18:00</strong></p>
+          <a class="enlace-artista" href="#informacion">Consultar información</a>
+        </article>
+        <article class="artista">
+          <img class="foto-artista" src="img/vetusta.png" alt="Grupo de Rock Vetusta Morla" width="400" height="400">
+          <h3>Vetusta Morla</h3><p>Rock sofisticado y enérgico que destaca por sus letras poéticas y una instrumentación muy cuidada</p>
+          <p><strong>Sábado · 18:00</strong></p>
+          <a class="enlace-artista" href="#informacion">Consultar información</a>
+        </article>
+        <article class="artista">
+          <img class="foto-artista" src="img/billie.png" alt="Artista musical Billie Eilish" width="400" height="400">
+          <h3>Billie Eilish</h3><p>Fusión hipnótica de electrónica minimalista, ritmos oscuros y voces susurradas.</p>
+          <p><strong>Sábado · 20:00</strong></p>
+          <a class="enlace-artista" href="#informacion">Consultar información</a>
+        </article>
+        <article class="artista">
+          <img class="foto-artista" src="img/daftpunk.png" alt="Grupo Musical Daft Punk. Tienen la cabeza cubierta con cascos futuristas." width="400" height="400">
+          <h3>Daft Punk</h3><p>Fusión innovadora de electrónica, disco y funk</p>
+          <p><strong>Sábado · 22:00</strong></p>
+          <a class="enlace-artista" href="#informacion">Consultar información</a>
+        </article>
+</div></section>
+<section id="informacion"><h2>Planifica tu visita</h2>
+<!-- Segundo contenedor independiente: practicar áreas sin alterar el cartel. -->
+<div class="panel-festival">
+ <div class="presentacion"><h3>Una experiencia compartida</h3><p>Descubre conciertos, zonas de descanso y actividades durante todo el fin de semana.</p></div>
+ <div class="horarios"><h3>Horarios</h3><ul><li>Viernes: apertura a las 17:00.</li><li>Sábado: apertura a las 16:00.</li><li>Consulta el horario de cada artista en el cartel.</li></ul></div>
+ <div class="entradas"><h3>Entradas</h3><p>Entrada de día: 25 €.</p><p>Abono completo: 40 €.</p><p>Precios ficticios. No se realizan compras.</p></div>
+ <div class="aviso"><h3>Información de acceso</h3><p>Recuerda traer tu entrada y consultar las opciones de transporte.</p></div>
+</div></section>
+</main><footer><p>3C Vibes · Ejemplo educativo</p></footer>
+</body></html>
