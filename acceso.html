@@ -1,159 +1,69 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Página de Acceso</title>
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      font-family: Arial, sans-serif;
-    }
-
-    body {
-      background-image: url('5.jpg');
-      background-size: cover;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      min-height: 100vh;
-    }
-
-    .login-container {
-      
-      padding: 10px;
-      border-radius: 222px;
-      box-shadow: 0 4px 15px rgba(151, 40, 40, 0.1);
-      width: 100%;
-      max-width: 450px;
-      text-align: center;
-    }
-
-    h1 {
-      margin-bottom: 20px;
-      color: #fefbfb;
-      font-size: 64px;
-      font-weight: bold;
-      font-family: 'victoriana', cursive;
-      display: flex;
-      justify-content: center;
-    }
-
-    p {
-      color: #666666;
-      margin-bottom: 25px;
-      font-size: 14px;
-    }
-
-    .funciones-box {
-      display: flex;
-      flex-direction: column;
-      gap: 25px;
-      margin-bottom: 25px;
-      background-color:  #FFFF00;
-      padding: 20px;
-    }
-
-    .opciones {
-      background-color: #f9f9f9;
-      border: 2px solid #e1e4e8;
-      border-radius: 8px;
-      padding: 15px;
-      cursor: pointer;
-      transition:  0.2s ease out;
-      text-align: left;
-      font-family: 'victoriana', cursive;
-      grid-template-rows: 3fr 3fr;
-      
-    }
-
-   
-    .opciones:hover {
-      border-color: rgb(220, 15, 15);
-      background-color: #e3f7e8;
-      transition: 0.2s ease-in-out;
-    }
-
-    .opciones input[type="radio"] {
-      margin-right: 10px;
-      cursor: pointer;
-      font-family: 'victoriana', cursive;
-    }
-
-
-    .option-title {
-      font-size: 20px;
-      font-weight: bold;
-      color: #2c2626;
-      font-family: 'victoriana', cursive;
-    }
-
-    .option-desc {
-      font-size: 18px;
-      color: #171515;
-      font-family: 'victoriana', cursive;
-      margin-top: 15px;
-      margin-left: 30px;
-    }
-
-    .btn-submit {
-      width: 100%;
-      background-color:  #2c2626;
-      color: rgb(238, 240, 229);
-      border: none;
-      padding: 12px;
-      border-radius: 8px;
-      font-size: 16px;
-      font-weight: bold;
-      cursor: pointer;
-      transition: background-color 0.2s ease;
-    }
-
-    .btn-submit:hover {
-      background-color:#dd7513;
-    }
-  
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>¿Qué hacemos hoy? - ESO me sirve</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body>
 
-  <div class="login-container">
+<body class="pagina-acceso">
+
+  <main class="tarjeta caja-acceso">
     <h1>¿Qué hacemos hoy?</h1>
-    <form action="#" method="POST">
-      <div class="funciones-box">
-        <label class="opciones">
-          <a href="categorias.html">
-          <input type="radio" name="accion" value="comprador" CHECKED>
-          <span class="option-title">Comprar</span>
-          </a>
-          <div class="option-desc">Encuentra lo que necesitas</div>
+
+    <form id="formulario-accion">
+
+      <div class="lista-opciones">
+
+        <label class="opcion">
+          <input type="radio" name="accion" value="categorias.html" checked>
+          <span>
+            <span class="titulo-opcion">Comprar</span>
+            <span class="descripcion-opcion">Encuentra lo que necesitas</span>
+          </span>
         </label>
 
-        <label class="opciones">
-          <a href="categorias.html">
-          <input type="radio" name="accion" value="vendedor">
-          <span class="option-title">Vender</span>
-          </a>
-          <div class="option-desc">Sácatelo de encima por unos eurillos o DÓNALO!</div>
+        <label class="opcion">
+          <input type="radio" name="accion" value="vender.html">
+          <span>
+            <span class="titulo-opcion">Vender</span>
+            <span class="descripcion-opcion">Sácatelo de encima por unos eurillos o ¡dónalo!</span>
+          </span>
         </label>
 
-        <label class="opciones">
-           <a href="categorias.html">
-          <input type="radio" name="accion" value="agrupado">
-          <span class="option-title">Agruparme</span>
-          </a>
-          <div class="option-desc">Solo podrás unirte a grupos de tu ESO</div>
+        <label class="opcion">
+          <input type="radio" name="accion" value="agruparme.html">
+          <span>
+            <span class="titulo-opcion">Agruparme</span>
+            <span class="descripcion-opcion">Solo podrás unirte a grupos de tu ESO</span>
+          </span>
         </label>
+
       </div>
 
-      <a href="categorias.html">
-      <button type="submit" class="btn-submit">¡Vamos a ello!</button>
-      </a>
+      <button class="boton" type="submit">¡Vamos a ello!</button>
 
     </form>
-  </div>
+  </main>
+
+  <a class="pestana-inicio" href="inicio.html" aria-label="Volver al inicio">
+    <span class="icono-inicio" aria-hidden="true">⌂</span>
+    <span class="texto-pestana">Volver al inicio</span>
+  </a>
+//parte de Rosa de cliente
+  <script>
+    document.getElementById("formulario-accion").addEventListener("submit", function(evento) {
+      evento.preventDefault();
+
+      const opcionSeleccionada = document.querySelector('input[name="accion"]:checked');
+
+      if (opcionSeleccionada) {
+        window.location.href = opcionSeleccionada.value;
+      }
+    });
+  </script>
 
 </body>
 </html>
