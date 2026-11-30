@@ -1,106 +1,32 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tu Carrito de Compra</title>
-    <style>
-        body {
-            font-family: sans-serif;
-            background-color: #fcfcfc;
-            background-image: url('13.png');
-            padding: 40px 20px;
-            color: #2e1502;
-        }
-
-        .container {
-            max-width: 600px;
-            margin: 0 auto;
-            background: #ffffff;
-            padding: 30px;
-            border-radius: 10px;
-            border: 2px solid #e0e0e0;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
-        }
-
-        h1 {
-            border-bottom: 2px solid #2e1502;
-            padding-bottom: 10px;
-            margin-bottom: 20px;
-            font-size: 1.8rem;
-        }
-
-        .detalle-compra {
-            background-color: #eaf5f7;
-            padding: 20px;
-            border-radius: 8px;
-            margin-bottom: 25px;
-        }
-
-        .fila {
-            display: flex;
-            justify-content: space-between;
-            margin-bottom: 10px;
-            font-size: 1.1rem;
-        }
-
-        .total {
-            border-top: 1px dashed #2e1502;
-            padding-top: 10px;
-            font-weight: bold;
-            font-size: 1.3rem;
-        }
-
-        /* Botón de Pago */
-        .btn-pagar {
-            background-color: #f16501;
-            color: white;
-            border: none;
-            padding: 15px 20px;
-            font-size: 1.1rem;
-            font-weight: bold;
-            border-radius: 5px;
-            cursor: pointer;
-            width: 100%;
-            text-transform: uppercase;
-            transition: background-color 0.2s;
-        }
-
-        .btn-pagar:hover {
-            background-color: #cc0000;
-        }
-
-        .Volver {
-            display: block;
-            text-align: center;
-            margin-top: 15px;
-            color: #666666;
-            text-decoration: none;
-            font-size: 0.9rem;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tu carrito de compra</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-
-    <div class="container">
-        <h1>Resumen de tu Carrito de Compra</h1>
-        
-        <div class="detalle-compra">
-            <div class="fila">
-                <span>Producto:</span>
-                <span id="nombre-producto" style="font-weight: bold;">Cargando...</span>
-            </div>
-            <div class="fila total">
-                <span>Total a pagar:</span>
-                <span id="precio-producto">0.00 €</span>
-            </div>
-        </div>
-
-        <!-- Opción de pagar -->
-        <button class="btn-pagar" onclick="procesarPago()">Proceder al Pago</button>
-        
-        <a href="cataloge.html" class="Volver">← Volver al catálogo</a>
+<body class="pagina-carrito">
+  <main class="tarjeta caja-carrito">
+    <h1>Resumen de tu carrito de compra</h1>
+    <div class="detalle-compra" aria-live="polite">
+      <div class="fila-compra"><span>Producto:</span><strong id="nombre-producto">Cargando...</strong></div>
+      <div class="fila-compra fila-total"><span>Total a pagar:</span><strong id="precio-producto">0,00 €</strong></div>
     </div>
-
+    <button class="boton" id="boton-pagar" type="button">Proceder al pago</button>
+    <a class="enlace-volver" href="cataloge.html">← Volver al catálogo</a>
+  </main>
+  <a class="pestana-inicio" href="inicio.html" aria-label="Volver al inicio"><span class="icono-inicio" aria-hidden="true">⌂</span><span class="texto-pestana">Volver al inicio</span></a>
+  <script>
+    const parametros = new URLSearchParams(window.location.search);
+    const producto = parametros.get("producto") || "Ningún producto seleccionado";
+    const precio = Number(parametros.get("precio") || 0);
+    document.getElementById("nombre-producto").textContent = producto;
+    document.getElementById("precio-producto").textContent =
+      (Number.isFinite(precio) ? precio.toFixed(2).replace(".", ",") : "0,00") + " €";
+    document.getElementById("boton-pagar").addEventListener("click", function () {
+      alert("Esta es una demostración: todavía no hay una pasarela de pago conectada.");
+    });
+  </script>
 </body>
 </html>
