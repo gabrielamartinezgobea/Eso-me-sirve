@@ -1,0 +1,51 @@
+.ies-group .btn-ver-grupos {
+  background-color: #43302E;
+  color: #ffffff;
+  border: 1px solid #43302E;
+  border-radius: 8px;
+  font-weight: 600;
+  padding: 0.65rem 1rem;
+  transition: background-color 0.2s ease;
+}
+.ies-group .btn-ver-grupos:hover {
+  background-color: #583b36;
+  color: #ffffff;
+}
+.ies-group .btn-ver-grupos:focus-visible {
+  outline: 3px solid #493c36;
+  outline-offset: 3px;
+}
+.ies-group .btn-crear-grupo {
+  background-color: #f8f5ef;
+  color: #43302E;
+  border: 1px solid #43302E;
+  border-radius: 8px;
+  font-weight: 600;
+  padding: 0.65rem 1rem;
+  transition: background-color 0.2s ease;
+}
+.ies-group .btn-crear-grupo:hover {
+  background-color: #e8dfd3;
+  color: #43302E;
+}
+.ies-group .btn-crear-grupo:focus-visible {
+  outline: 3px solid #493c36;
+  outline-offset: 3px;
+}
+.ies-group .btn-unirme {
+  background-color: #3f704c;
+  color: #ffffff;
+  border: 1px solid #3f704c;
+  border-radius: 8px;
+  font-weight: 600;
+  padding: 0.65rem 1rem;
+  transition: background-color 0.2s ease;
+}
+.ies-group .btn-unirme:hover {
+  background-color: #315a3d;
+  color: #ffffff;
+}
+.ies-group .btn-unirme:focus-visible {
+  outline: 3px solid #493c36;
+  outline-offset: 3px;
+}/*# sourceMappingURL=botones.css.map */

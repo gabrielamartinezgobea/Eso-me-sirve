@@ -1,0 +1,273 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agruparme - ESO me sirve</title>
+
+    <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="css/catalogo-adaptable.css">
+
+    <!--la parte de Sass-->
+    <link rel="stylesheet" href="css/botones.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">ESO me sirve</a>
+                <a href="acceso.html" class="btn btn-outline-secondary">Volver</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container py-4">
+
+        <h1 class="text-center">Agruparme</h1>
+
+        <p class="text-center">
+            Si hay un motivo para juntarse, aquí se hace sin problema.
+            Agruparos para coordinar una actividad o realizar una compra conjunta.
+        </p>
+
+        <section class="row g-4" id="institutos">
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <article class="card ies-group h-100">
+                    <img src="manrique.jpg" class="card-img-top" alt="IES Jorge Manrique">
+                    <div class="card-body">
+                        <h2 class="card-title h5">IES Jorge Manrique</h2>
+                        <p class="card-text">Encuentra compañeros y organiza actividades con otros alumnos y familias.</p>
+
+                        <label for="curso-manrique" class="form-label">Selecciona tu curso:</label>
+                        <select id="curso-manrique" class="form-select">
+                            <option value="1">1.º ESO</option>
+                            <option value="2">2.º ESO</option>
+                            <option value="3">3.º ESO</option>
+                            <option value="4">4.º ESO</option>
+                        </select>
+
+                        <button class="btn btn-primary mt-3 w-100 btn-ver-grupos"
+                            type="button"
+                            data-seccion="grupos-manrique"
+                            data-curso="curso-manrique"
+                            data-instituto="IES Jorge Manrique">
+                            Ver grupos
+                        </button>
+
+                        <button class="btn btn-outline-primary mt-2 w-100 btn-crear-grupo"
+                            type="button"
+                            data-instituto="IES Jorge Manrique"
+                            data-curso="curso-manrique"
+                            data-formulario="formulario-manrique">
+                            Crear grupo nuevo
+                        </button>
+
+                        <div id="grupos-manrique" class="grupos-disponibles mt-3" aria-live="polite"></div>
+                        <div id="formulario-manrique" class="formulario-crear mt-3"></div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <article class="card ies-group h-100">
+                    <img src="paL.png" class="card-img-top" alt="IES Pintor Antonio López">
+                    <div class="card-body">
+                        <h2 class="card-title h5">IES Pintor Antonio López</h2>
+                        <p class="card-text">Encuentra compañeros y organiza actividades con otros alumnos y familias.</p>
+
+                        <label for="curso-pintor" class="form-label">Selecciona tu curso:</label>
+                        <select id="curso-pintor" class="form-select">
+                            <option value="1">1.º ESO</option>
+                            <option value="2">2.º ESO</option>
+                            <option value="3">3.º ESO</option>
+                            <option value="4">4.º ESO</option>
+                        </select>
+
+                        <button class="btn btn-primary mt-3 w-100 btn-ver-grupos"
+                            type="button"
+                            data-seccion="grupos-pintor"
+                            data-curso="curso-pintor"
+                            data-instituto="IES Pintor Antonio López">
+                            Ver grupos
+                        </button>
+
+                        <button class="btn btn-outline-primary mt-2 w-100 btn-crear-grupo"
+                            type="button"
+                            data-instituto="IES Pintor Antonio López"
+                            data-curso="curso-pintor"
+                            data-formulario="formulario-pintor">
+                            Crear grupo nuevo
+                        </button>
+
+                        <div id="grupos-pintor" class="grupos-disponibles mt-3" aria-live="polite"></div>
+                        <div id="formulario-pintor" class="formulario-crear mt-3"></div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <article class="card ies-group h-100">
+                    <img src="sampedro.JPG" class="card-img-top" alt="IES José Luis Sampedro">
+                    <div class="card-body">
+                        <h2 class="card-title h5">IES José Luis Sampedro</h2>
+                        <p class="card-text">Encuentra compañeros y organiza actividades con otros alumnos y familias.</p>
+
+                        <label for="curso-sampedro" class="form-label">Selecciona tu curso:</label>
+                        <select id="curso-sampedro" class="form-select">
+                            <option value="1">1.º ESO</option>
+                            <option value="2">2.º ESO</option>
+                            <option value="3">3.º ESO</option>
+                            <option value="4">4.º ESO</option>
+                        </select>
+
+                        <button class="btn btn-primary mt-3 w-100 btn-ver-grupos"
+                            type="button"
+                            data-seccion="grupos-sampedro"
+                            data-curso="curso-sampedro"
+                            data-instituto="IES José Luis Sampedro">
+                            Ver grupos
+                        </button>
+
+                        <button class="btn btn-outline-primary mt-2 w-100 btn-crear-grupo"
+                            type="button"
+                            data-instituto="IES José Luis Sampedro"
+                            data-curso="curso-sampedro"
+                            data-formulario="formulario-sampedro">
+                            Crear grupo nuevo
+                        </button>
+
+                        <div id="grupos-sampedro" class="grupos-disponibles mt-3" aria-live="polite"></div>
+                        <div id="formulario-sampedro" class="formulario-crear mt-3"></div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <article class="card ies-group h-100">
+                    <img src="caballe.jpg" class="card-img-top" alt="IES Montserrat Caballé">
+                    <div class="card-body">
+                        <h2 class="card-title h5">IES Montserrat Caballé</h2>
+                        <p class="card-text">Encuentra compañeros y organiza actividades con otros alumnos y familias.</p>
+
+                        <label for="curso-montserrat" class="form-label">Selecciona tu curso:</label>
+                        <select id="curso-montserrat" class="form-select">
+                            <option value="1">1.º ESO</option>
+                            <option value="2">2.º ESO</option>
+                            <option value="3">3.º ESO</option>
+                            <option value="4">4.º ESO</option>
+                        </select>
+
+                        <button class="btn btn-primary mt-3 w-100 btn-ver-grupos"
+                            type="button"
+                            data-seccion="grupos-montserrat"
+                            data-curso="curso-montserrat"
+                            data-instituto="IES Montserrat Caballé">
+                            Ver grupos
+                        </button>
+
+                        <button class="btn btn-outline-primary mt-2 w-100 btn-crear-grupo"
+                            type="button"
+                            data-instituto="IES Montserrat Caballé"
+                            data-curso="curso-montserrat"
+                            data-formulario="formulario-montserrat">
+                            Crear grupo nuevo
+                        </button>
+
+                        <div id="grupos-montserrat" class="grupos-disponibles mt-3" aria-live="polite"></div>
+                        <div id="formulario-montserrat" class="formulario-crear mt-3"></div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <article class="card ies-group h-100">
+                    <img src="humanitas.JPG" class="card-img-top" alt="Humanitas Tres Cantos">
+                    <div class="card-body">
+                        <h2 class="card-title h5">Humanitas - Tres Cantos</h2>
+                        <p class="card-text">Encuentra compañeros y organiza actividades con otros alumnos y familias.</p>
+
+                        <label for="curso-humanitas" class="form-label">Selecciona tu curso:</label>
+                        <select id="curso-humanitas" class="form-select">
+                            <option value="1">1.º ESO</option>
+                            <option value="2">2.º ESO</option>
+                            <option value="3">3.º ESO</option>
+                            <option value="4">4.º ESO</option>
+                        </select>
+
+                        <button class="btn btn-primary mt-3 w-100 btn-ver-grupos"
+                            type="button"
+                            data-seccion="grupos-humanitas"
+                            data-curso="curso-humanitas"
+                            data-instituto="Humanitas - Tres Cantos">
+                            Ver grupos
+                        </button>
+
+                        <button class="btn btn-outline-primary mt-2 w-100 btn-crear-grupo"
+                            type="button"
+                            data-instituto="Humanitas - Tres Cantos"
+                            data-curso="curso-humanitas"
+                            data-formulario="formulario-humanitas">
+                            Crear grupo nuevo
+                        </button>
+
+                        <div id="grupos-humanitas" class="grupos-disponibles mt-3" aria-live="polite"></div>
+                        <div id="formulario-humanitas" class="formulario-crear mt-3"></div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <article class="card ies-group h-100">
+                    <img src="mercedarias.jpg" class="card-img-top" alt="Colegio Nuestra Señora de la Merced">
+                    <div class="card-body">
+                        <h2 class="card-title h5">Colegio Nuestra Señora de la Merced</h2>
+                        <p class="card-text">Encuentra compañeros y organiza actividades con otros alumnos y familias.</p>
+
+                        <label for="curso-merced" class="form-label">Selecciona tu curso:</label>
+                        <select id="curso-merced" class="form-select">
+                            <option value="1">1.º ESO</option>
+                            <option value="2">2.º ESO</option>
+                            <option value="3">3.º ESO</option>
+                            <option value="4">4.º ESO</option>
+                        </select>
+
+                        <button class="btn btn-primary mt-3 w-100 btn-ver-grupos"
+                            type="button"
+                            data-seccion="grupos-mercedarias"
+                            data-curso="curso-merced"
+                            data-instituto="Colegio Nuestra Señora de la Merced">
+                            Ver grupos
+                        </button>
+
+                        <button class="btn btn-outline-primary mt-2 w-100 btn-crear-grupo"
+                            type="button"
+                            data-instituto="Colegio Nuestra Señora de la Merced"
+                            data-curso="curso-merced"
+                            data-formulario="formulario-merced">
+                            Crear grupo nuevo
+                        </button>
+
+                        <div id="grupos-mercedarias" class="grupos-disponibles mt-3" aria-live="polite"></div>
+                        <div id="formulario-merced" class="formulario-crear mt-3"></div>
+                    </div>
+                </article>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="text-center py-4">
+        <p>ESO me sirve - Compartir es crecer</p>
+    </footer>
+
+    <script src="js/catalogo-adaptable.js"></script>
+
+</body>
+</html>
+```

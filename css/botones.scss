@@ -1,0 +1,59 @@
+
+$color-principal:  #43302E;
+$color-crema: #f8f5ef;
+$color-texto: #493c36;
+$color-verde: #3f704c;
+$radio-boton: 8px;
+
+$color-principal-hover: #583b36;
+$color-crema-hover: #e8dfd3;
+$color-verde-hover: #315a3d;
+
+@mixin estilo-boton($fondo, $texto, $borde, $hover) {
+    background-color: $fondo;
+    color: $texto;
+    border: 1px solid $borde;
+    border-radius: $radio-boton;
+    font-weight: 600;
+    padding: 0.65rem 1rem;
+    transition: background-color 0.2s ease;
+
+    &:hover {
+        background-color: $hover;
+        color: $texto;
+    }
+
+    &:focus-visible {
+        outline: 3px solid $color-texto;
+        outline-offset: 3px;
+    }
+}
+
+.ies-group {
+    .btn-ver-grupos {
+        @include estilo-boton(
+            $color-principal,
+            #ffffff,
+            $color-principal,
+            $color-principal-hover
+        );
+    }
+
+    .btn-crear-grupo {
+        @include estilo-boton(
+            $color-crema,
+            $color-principal,
+            $color-principal,
+            $color-crema-hover
+        );
+    }
+
+    .btn-unirme {
+        @include estilo-boton(
+            $color-verde,
+            #ffffff,
+            $color-verde,
+            $color-verde-hover
+        );
+    }
+}
